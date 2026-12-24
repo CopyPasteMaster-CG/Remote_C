@@ -1,0 +1,2 @@
+./a/segger_rtt.o: ..\MIDDLE\RTT\SEGGER_RTT.c ..\MIDDLE\RTT\SEGGER_RTT.h \
+  ..\MIDDLE\RTT\SEGGER_RTT_Conf.h

@@ -1,0 +1,7 @@
+./a/tx_queue_initialize.o: \
+  ..\MIDDLE\threadx\common\src\tx_queue_initialize.c \
+  ..\MIDDLE\threadx\common\inc\tx_api.h \
+  ..\MIDDLE\threadx\ports\cortex_m3\keil\inc\tx_port.h \
+  ..\MIDDLE\threadx\ports\cortex_m3\keil\inc\tx_user.h \
+  ..\MIDDLE\threadx\utility\execution_profile_kit\tx_execution_profile.h \
+  ..\MIDDLE\threadx\common\inc\tx_queue.h
